@@ -1,15 +1,30 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Navigation, Hero, SocialLinks, About, Projects, Resume, SplashScreen, CursorFollower, SmoothScroll } from './components';
 import portfolioData from './data/portfolio';
 import './App.css';
 
+type Theme = 'dark' | 'light';
+
 function App() {
   const [showSplash, setShowSplash] = useState(true);
   const [showContent, setShowContent] = useState(false);
+  const [theme, setTheme] = useState<Theme>(() => {
+    const savedTheme = localStorage.getItem('portfolio-theme');
+    return savedTheme === 'light' ? 'light' : 'dark';
+  });
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem('portfolio-theme', theme);
+  }, [theme]);
 
   const handleSplashComplete = () => {
     setShowSplash(false);
     setShowContent(true);
+  };
+
+  const toggleTheme = () => {
+    setTheme((currentTheme) => currentTheme === 'dark' ? 'light' : 'dark');
   };
 
   return (
@@ -20,7 +35,7 @@ function App() {
       
       <div className={`relative min-h-screen noise-bg ${showContent ? 'content-visible' : 'content-hidden'}`}>
       {/* Navigation */}
-      <Navigation items={portfolioData.navigation} />
+      <Navigation items={portfolioData.navigation} theme={theme} onThemeToggle={toggleTheme} />
       
       {/* Social Links Panel */}
       <SocialLinks links={portfolioData.socials} />

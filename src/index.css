@@ -42,6 +42,7 @@
   --color-border-hover: rgba(255, 255, 255, 0.15);
   --color-glass-bg: rgba(255, 255, 255, 0.03);
   --color-glass-border: rgba(255, 255, 255, 0.08);
+  color-scheme: dark;
 
   /* Typography */
   --font-primary: Inter, sans-serif;
@@ -69,6 +70,20 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='light'] {
+  --color-background-start: #f7f9fc;
+  --color-background-end: #f7f9fc;
+  --color-text-primary: #172033;
+  --color-text-secondary: #475569;
+  --color-text-body: #526174;
+  --color-text-muted: #718096;
+  --color-border: rgba(23, 32, 51, 0.12);
+  --color-border-hover: rgba(23, 32, 51, 0.2);
+  --color-glass-bg: rgba(255, 255, 255, 0.72);
+  --color-glass-border: rgba(23, 32, 51, 0.12);
+  color-scheme: light;
 }
 
 /* Reset */
