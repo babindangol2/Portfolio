@@ -45,10 +45,10 @@ export const portfolioData: PortfolioData = {
 
   projects: [
     {
-      id: 'Ird-app',
-      title: 'Hisaav - Invetory Management App',
+      id: 'inventory-app',
+      title: 'Inventory Management Platform',
       description:
-        'A comprehensive inventory management solution for small businesses, featuring real-time stock tracking, sales analytics, and multi-user collaboration.`',
+        'A comprehensive inventory management solution for small businesses, featuring real-time stock tracking, sales analytics, and multi-user collaboration.',
       thumbnail: '/projects/finflow.jpg',
       tags: ['Flutter', 'Dart', 'Firebase', 'Getx'],
       // liveUrl: 'https://finflow.app',
@@ -57,25 +57,54 @@ export const portfolioData: PortfolioData = {
       year: 2023,
     },
     {
-      id: 'dishhome-app',
-      title: 'Dishhome',
+      id: 'tv-subscription-app',
+      title: 'TV Subscription Platform',
       description:
-        'A sleek, user-friendly app for managing your Dishhome TV subscription, with features like bill tracking, channel browsing, and support chat.',
+        'A sleek, user-friendly app for managing TV subscriptions, with features like bill tracking, channel browsing, and support chat.',
       thumbnail: '/projects/vitalsync.jpg',
-      tags: ['Flutter', ],
-      liveUrl: 'https://vitalsync.io',
+      tags: ['Flutter'],
       featured: true,
       year: 2025,
     },
     {
-      id: 'medical-app',
-      title: 'MediPuzzel',
+      id: 'medical-education-app',
+      title: 'Medical Education Learning Platform',
       description:
-        'Medipuzzle is a game-based learning platform for Medical Education that makes learning online easier',
+        'A game-based learning platform for medical education designed to make online learning more engaging and accessible. Integrated eSewa, Khalti, and Stripe payments.',
       thumbnail: '/projects/luxe.jpg',
-      tags: ['Flutter','Dart','Firebase', 'Stripe'],
+      tags: ['Flutter', 'Dart', 'Firebase', 'eSewa', 'Khalti', 'Stripe'],
       featured: true,
       year: 2024,
+    },
+    {
+      id: 'lms',
+      title: 'Learning Management Systems',
+      description:
+        'Learning management solutions developed for national-level education and medical entrance preparation, including grading-sheet distribution for an international education program in Guatemala, study and assessment workflows, and eSewa payments for purchasing mock-test packages.',
+      thumbnail: '/projects/national-lms.jpg',
+      tags: ['Flutter', 'Dart', 'BLoC', 'Clean Architecture', 'eSewa'],
+      featured: true,
+      year: 2025,
+    },
+    {
+      id: 'hospital-app',
+      title: 'Hospital Patient Imaging App',
+      description:
+        'A hospital application that enables patients to securely view radiology images and related imaging records.',
+      thumbnail: '/projects/hospital-app.jpg',
+      tags: ['Flutter', 'Dart', 'Healthcare', 'Medical Imaging'],
+      featured: true,
+      year: 2026,
+    },
+    {
+      id: 'attendance-app',
+      title: 'Attendance and Payroll Management System',
+      description:
+        'A workforce management system with location- and IP address-based clock-in and clock-out, attendance tracking, and integrated payroll.',
+      thumbnail: '/projects/attendance-app.jpg',
+      tags: ['Flutter', 'Dart', 'Location', 'Payroll'],
+      featured: true,
+      year: 2026,
     },
   ],
 
